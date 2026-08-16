@@ -1,0 +1,24 @@
+# Build output
+build/
+*.apk
+*.idsig
+
+# Local toolchain scratch
+tools/
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test scratch (in case tests are run from the repo root)
+build/test-storage/

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unciv Local Server</string>
+    <string name="help_text">HOW TO USE
+----------
+1. Turn on the Wi-Fi hotspot on THIS phone.
+2. Press "Start server".
+3. On every phone (including this one) open Unciv and set
+   Options -> Multiplayer -> Server address to the address
+   shown above, then press "Check connection to server".
+4. Host a new Online Multiplayer game in Unciv and share the
+   game ID with the other players, or add an existing game ID
+   under Main Menu -> Multiplayer -> Add multiplayer game.
+
+Long-press a save file below to delete it from the server.</string>
+</resources>
